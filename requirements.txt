@@ -1,0 +1,15 @@
+# =============================================================
+# Requirements for LangGraph Meeting Notes Organizer
+# =============================================================
+# langgraph        - Framework for building stateful, multi-step LLM graphs
+# langchain-openai - OpenAI integration (ChatOpenAI wrapper)
+# openai           - OpenAI Python SDK (used by langchain-openai)
+# python-dotenv    - Loads environment variables from .env (keeps the key safe)
+# pydantic         - Typed state model for the LangGraph state
+# =============================================================
+
+langgraph>=0.3.0
+langchain-openai>=0.3.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
